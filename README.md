@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-safety-ledger-check-hero-zh-light.webp" width="100%" alt="dsh-safety-ledger-check 配图：左列是插件名与两行价值句；右侧是一份安全教育与资格台账——李强、学时 16 低于下限 24、证书有效期至 2029-01-10——下方是 SL-001 差异卡：第 1 行、字段 trainingHours、依据《生产经营单位安全培训规定》第十三条，底部 issues[] 1 条、skipped[] 0 条，结论留给审核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-zh-light.webp" width="100%" alt="dsh-safety-ledger-check 配图：左列是插件名与两行价值句；右侧是一份安全教育与资格台账——李强、学时 16 低于下限 24、证书有效期至 2029-01-10——下方是 SL-001 差异卡：第 1 行、字段 trainingHours、依据《生产经营单位安全培训规定》第十三条，底部 issues[] 1 条、skipped[] 0 条，结论留给审核人">
 </picture>
 
 # dsh-safety-ledger-check
@@ -38,7 +38,7 @@ dsh plugin --profile <name> add dsh-safety-ledger-check
 
 ## 它是什么
 
-![dsh-safety-ledger-check 真实终端运行](docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -60,8 +60,8 @@ dsh plugin --profile <name> add dsh-safety-ledger-check
 **边界：** 核对的是台账，不是现场。不验证证书真伪（那要上全国工程质量安全监管信息平台），也不判断某工种是否属于特种作业范围（工种目录按 60 号令第二条另行规定）。空格报的是「台账没有记录」，不是「没有发生过」。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check 结构图：左列是台账的列，中列是 SL-001..SL-011 的判据（按数值、存在、日期差、占位符分色），右列是规则引用的条款号（引文逐字核对）；十条规则按证据等级分三带——直接依据上限 error、原则推导上限 warn、机构配置上限 info。底部 issues[] 带规则号、行号、字段与条款，skipped[] 写明缺列、停用或未选中；虚线边界列出 SL-009 未实现与十本台账只覆盖一本。结论留给审核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check 结构图：左列是台账的列，中列是 SL-001..SL-011 的判据（按数值、存在、日期差、占位符分色），右列是规则引用的条款号（引文逐字核对）；十条规则按证据等级分三带——直接依据上限 error、原则推导上限 warn、机构配置上限 info。底部 issues[] 带规则号、行号、字段与条款，skipped[] 写明缺列、停用或未选中；虚线边界列出 SL-009 未实现与十本台账只覆盖一本。结论留给审核人">
 </picture>
 
 ## 三步上手

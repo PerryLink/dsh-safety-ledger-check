@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: बाईं ओर नाम और दो मूल्य-पंक्तियाँ; दाईं ओर सुरक्षा-योग्यता रजिस्टर की एक पंक्ति (Li Qiang, 24 की न्यूनतम सीमा के मुकाबले 16 घंटे) जिसका सेल चिह्नित है, SL-001 अंतर-कार्ड — पंक्ति 1, फ़ील्ड trainingHours, आदेश सं. 3 अनुच्छेद 13 — और रिपोर्ट पट्टी: issues[] 1, skipped[] 0, निर्णय समीक्षक के पास">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: बाईं ओर नाम और दो मूल्य-पंक्तियाँ; दाईं ओर सुरक्षा-योग्यता रजिस्टर की एक पंक्ति (Li Qiang, 24 की न्यूनतम सीमा के मुकाबले 16 घंटे) जिसका सेल चिह्नित है, SL-001 अंतर-कार्ड — पंक्ति 1, फ़ील्ड trainingHours, आदेश सं. 3 अनुच्छेद 13 — और रिपोर्ट पट्टी: issues[] 1, skipped[] 0, निर्णय समीक्षक के पास">
 </picture>
 
 # dsh-safety-ledger-check
@@ -54,11 +54,11 @@ dsh plugin --profile <name> add dsh-safety-ledger-check
 **सीमा:** यह रजिस्टर जाँचता है, साइट नहीं। प्रमाणपत्र की प्रामाणिकता नहीं जाँचता — उसके लिए राष्ट्रीय गुणवत्ता-सुरक्षा पर्यवेक्षण मंच चाहिए — और यह भी तय नहीं करता कि कोई व्यवसाय विशेष-संचालन सूची में है या नहीं, जो आदेश 60 के अनुच्छेद 2 में अलग प्रकाशित है। खाली सेल «रजिस्टर में दर्ज नहीं» बताता है, «हुआ ही नहीं» नहीं।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check, संरचना: बाईं ओर रजिस्टर के कॉलम, बीच में SL-001..SL-011 के मानदंड (संख्या, उपस्थिति, तिथि-अंतर और प्लेसहोल्डर के अनुसार रंग) और दाईं ओर वह धारा जिसे हर नियम उद्धृत करता है; दस नियम तीन साक्ष्य-पट्टियों में हैं जिनकी सीमाएँ error, warn और info हैं। नीचे issues[] में नियम, पंक्ति, फ़ील्ड और धारा, तथा skipped[] में अनुपस्थित कॉलम, बंद या अचयनित नियम; एक बिंदुयुक्त पट्टी SL-009 को अप्रयुक्त और दस में से एक रजिस्टर को कवर बताती है। निर्णय समीक्षक के पास रहता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check, संरचना: बाईं ओर रजिस्टर के कॉलम, बीच में SL-001..SL-011 के मानदंड (संख्या, उपस्थिति, तिथि-अंतर और प्लेसहोल्डर के अनुसार रंग) और दाईं ओर वह धारा जिसे हर नियम उद्धृत करता है; दस नियम तीन साक्ष्य-पट्टियों में हैं जिनकी सीमाएँ error, warn और info हैं। नीचे issues[] में नियम, पंक्ति, फ़ील्ड और धारा, तथा skipped[] में अनुपस्थित कॉलम, बंद या अचयनित नियम; एक बिंदुयुक्त पट्टी SL-009 को अप्रयुक्त और दस में से एक रजिस्टर को कवर बताती है। निर्णय समीक्षक के पास रहता है">
 </picture>
 
-![dsh-safety-ledger-check का असली टर्मिनल रन](docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

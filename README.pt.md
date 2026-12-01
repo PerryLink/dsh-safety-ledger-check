@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: à esquerda o nome e duas frases de valor; à direita uma linha do registro de segurança e qualificação (Li Qiang, 16 horas contra o mínimo de 24) com a célula marcada, o cartão de diferença SL-001 — linha 1, campo trainingHours, Ordem n.º 3 artigo 13 — e a faixa do relatório: issues[] 1, skipped[] 0, a conclusão fica com o revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: à esquerda o nome e duas frases de valor; à direita uma linha do registro de segurança e qualificação (Li Qiang, 16 horas contra o mínimo de 24) com a célula marcada, o cartão de diferença SL-001 — linha 1, campo trainingHours, Ordem n.º 3 artigo 13 — e a faixa do relatório: issues[] 1, skipped[] 0, a conclusão fica com o revisor">
 </picture>
 
 # dsh-safety-ledger-check
@@ -54,11 +54,11 @@ Ela responde a estas perguntas:
 **Limite:** confere o registro, não a obra. Não verifica a autenticidade do certificado — isso exige a plataforma nacional de supervisão de qualidade e segurança — nem decide se um ofício pertence ao catálogo de operações especiais, publicado à parte no artigo 2 da Ordem 60. Uma célula vazia é informada como «o registro não o registra», nunca como «não aconteceu».
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check, estrutura: à esquerda as colunas do registro, ao centro os critérios de SL-001..SL-011 (codificados por cor conforme número, presença, intervalo de datas e marcador) e à direita o artigo que cada regra cita; as dez regras ficam em três faixas de evidência com tetos error, warn e info. Embaixo, issues[] com regra, linha, campo e cláusula, e skipped[] com colunas ausentes, regras desativadas ou não selecionadas; uma faixa tracejada regista SL-009 não implementado e um de dez livros coberto. A conclusão fica com o revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check, estrutura: à esquerda as colunas do registro, ao centro os critérios de SL-001..SL-011 (codificados por cor conforme número, presença, intervalo de datas e marcador) e à direita o artigo que cada regra cita; as dez regras ficam em três faixas de evidência com tetos error, warn e info. Embaixo, issues[] com regra, linha, campo e cláusula, e skipped[] com colunas ausentes, regras desativadas ou não selecionadas; uma faixa tracejada regista SL-009 não implementado e um de dez livros coberto. A conclusão fica com o revisor">
 </picture>
 
-![dsh-safety-ledger-check: execução real de terminal](docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

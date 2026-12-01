@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: plugin name and two value lines on the left; on the right one safety-education ledger row — Li Qiang, 16 hours against the 24-hour floor, certificate valid to 2029-01-10 — then the SL-001 finding card (row 1, field trainingHours, Order No. 3 Article 13) and the report strip: issues[] 1, skipped[] 0, the verdict stays with the reviewer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: plugin name and two value lines on the left; on the right one safety-education ledger row — Li Qiang, 16 hours against the 24-hour floor, certificate valid to 2029-01-10 — then the SL-001 finding card (row 1, field trainingHours, Order No. 3 Article 13) and the report strip: issues[] 1, skipped[] 0, the verdict stays with the reviewer">
 </picture>
 
 # dsh-safety-ledger-check
@@ -56,11 +56,11 @@ It answers these questions:
 **Boundary:** it checks the ledger, not the site. It does not verify that a certificate is genuine — that needs the national quality-and-safety supervision platform — and it does not decide whether a trade falls inside the special-operation catalogue, which is published separately under Order 60, Article 2. A blank cell is reported as "the ledger does not record it", never as "it did not happen".
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check structure: ledger columns on the left, the criteria of SL-001..SL-011 in the middle (colour-coded by number, presence, date-gap and placeholder checks), and the article each rule cites on the right; the ten rules sit in three evidence bands whose ceilings are error, warn and info. The bottom band projects issues[] with rule, row, field and clause, and skipped[] naming missing columns, disabled or unselected rules; a dashed boundary records SL-009 as not implemented and one of ten ledgers as covered. The verdict stays with the reviewer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check structure: ledger columns on the left, the criteria of SL-001..SL-011 in the middle (colour-coded by number, presence, date-gap and placeholder checks), and the article each rule cites on the right; the ten rules sit in three evidence bands whose ceilings are error, warn and info. The bottom band projects issues[] with rule, row, field and clause, and skipped[] naming missing columns, disabled or unselected rules; a dashed boundary records SL-009 as not implemented and one of ten ledgers as covered. The verdict stays with the reviewer">
 </picture>
 
-![dsh-safety-ledger-check: real terminal run](docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 
