@@ -11,7 +11,7 @@
 
 Um plugin de conferência de registros para DeepSeek Harness: um registro plano (uma linha por pessoa por evento) é comparado com um pacote de regras versionado que verifica horas de treinamento prévio, os quatro elementos do registro de treinamento, certificados de operação especial e sua validade, e os seis meses de estágio — listando apenas diferenças apontáveis dentro do material, sem parecer de conformidade e sem atribuição de responsabilidade.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

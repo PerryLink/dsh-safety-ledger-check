@@ -7,13 +7,13 @@
 
 # dsh-safety-ledger-check
 
-Current version `0.1.5`.
+Current version `0.1.6`.
 
 **Check a construction safety-qualification ledger line by line against the clauses and get the list of which row, what is missing, and which clause requires it — the verdict stays with the reviewer.**
 
 A ledger checker plugin for DeepSeek Harness: one flat ledger (one row per person per event) runs against a versioned rule pack that checks pre-job training hours, the four elements of a training record, special-operation certificates and their validity, and the six-month internship — listing only differences it can point to inside the material, with no compliance verdict and no liability finding.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
