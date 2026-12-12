@@ -11,7 +11,7 @@
 
 Un plugin de verificación de registros para DeepSeek Harness: un registro plano (una fila por persona y evento) se contrasta con un paquete de reglas versionado que revisa horas de formación previa, los cuatro elementos del registro de formación, certificados de operación especial y su vigencia, y los seis meses de prácticas; solo enumera diferencias señalables dentro del material, sin dictamen de cumplimiento ni atribución de responsabilidad.
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
