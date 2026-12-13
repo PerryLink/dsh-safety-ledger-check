@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.11] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `safety_ledger_check` output on `samples/quickstart/input/SL-001-unsafe.yaml` (1 error · 0 warnings · 0 references; SL-001 trainingHours 16 below the configured minimum of 24, cited to Article 13 of the Work Safety Training Provisions). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. README version lines synced to 0.1.11. Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.1.10] - 2026-12-13
 
 ### Changed

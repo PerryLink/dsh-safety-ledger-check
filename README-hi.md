@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: बाईं ओर नाम और दो मूल्य-पंक्तियाँ; दाईं ओर सुरक्षा-योग्यता रजिस्टर की एक पंक्ति (Li Qiang, 24 की न्यूनतम सीमा के मुकाबले 16 घंटे) जिसका सेल चिह्नित है, SL-001 अंतर-कार्ड — पंक्ति 1, फ़ील्ड trainingHours, आदेश सं. 3 अनुच्छेद 13 — और रिपोर्ट पट्टी: issues[] 1, skipped[] 0, निर्णय समीक्षक के पास">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png" width="100%" alt="dsh-safety-ledger-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में safety_ledger_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और सुरक्षा शिक्षा/योग्यता लेजर जाँच रिपोर्ट (कुल: 1 त्रुटि · 0 चेतावनी · 0 संदर्भ; SL-001: पंक्ति 1 का `trainingHours` 16 है, निर्धारित न्यूनतम 24 से कम, कार्य-सुरक्षा प्रशिक्षण विनियम के अनुच्छेद 13 के आधार पर; सभी घोषित जाँचें चलीं)">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>safety_ledger_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में नमूना सुरक्षा शिक्षा/योग्यता लेजर का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (कुल: 1 त्रुटि · 0 चेतावनी · 0 संदर्भ; SL-001: पंक्ति 1 का <code>trainingHours</code> 16 है, निर्धारित न्यूनतम 24 से कम, कार्य-सुरक्षा प्रशिक्षण विनियम के अनुच्छेद 13 के आधार पर; सभी घोषित जाँचें चलीं)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-safety-ledger-check
+
+वर्तमान संस्करण `0.1.11`।
 
 **निर्माण सुरक्षा-योग्यता रजिस्टर को पंक्ति-दर-पंक्ति धाराओं से मिलाएँ और पाएँ कि कौन-सी पंक्ति, क्या अनुपस्थित है और कौन-सी धारा उसकी माँग करती है — निर्णय समीक्षक का ही रहता है।**
 
@@ -310,6 +311,8 @@ node samples/quickstart/run.mjs
 | `samples/quickstart/` | बंडल नमूना, अपेक्षित आउटपुट और रन स्क्रिप्ट |
 | `tests/` | vitest: हर नियम के लिए अनुरूप/उल्लंघन fixture जोड़ी |
 | `scripts/` | उद्धरण, lockfile, स्व-निहित और पाँच-भाषा README गेट |
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनती हैं (hero के लिए Pillow, संरचना-चित्र के लिए हाथ से लिखा SVG) और दोबारा चलाई जा सकती हैं; पुराना एकल-संस्करण फ़्लो डायग्राम, hero और डेमो बाहरी लिंक के लिए `docs/assets/` में रखे गए हैं, जबकि README केवल नए hero और flow-v5 light/dark जोड़ों को संदर्भित करते हैं।
 

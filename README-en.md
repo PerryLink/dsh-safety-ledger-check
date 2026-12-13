@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: plugin name and two value lines on the left; on the right one safety-education ledger row — Li Qiang, 16 hours against the 24-hour floor, certificate valid to 2029-01-10 — then the SL-001 finding card (row 1, field trainingHours, Order No. 3 Article 13) and the report strip: issues[] 1, skipped[] 0, the verdict stays with the reviewer">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png" width="100%" alt="dsh-safety-ledger-check real tool-result card: the safety_ledger_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real safety-education/qualification ledger check report (totals: 1 error · 0 warnings · 0 references; SL-001: row 1's `trainingHours` is 16, below the configured minimum of 24, citing Article 13 of the Work Safety Training Provisions; every declared check ran)">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>safety_ledger_check</code> tool result — the absolute path of the sample safety-education/qualification ledger as input and the tool's genuine Markdown check report as output (totals: 1 error · 0 warnings · 0 references; SL-001: row 1's <code>trainingHours</code> is 16, below the configured minimum of 24, citing Article 13 of the Work Safety Training Provisions; every declared check ran). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-safety-ledger-check
 
-Current version `0.1.10`.
+Current version `0.1.11`.
 
 **Check a construction safety-qualification ledger line by line against the clauses and get the list of which row, what is missing, and which clause requires it — the verdict stays with the reviewer.**
 
@@ -338,6 +337,8 @@ Directory layout:
 | `samples/quickstart/` | Bundled sample, expected output, and run script |
 | `tests/` | vitest: a compliant/violating fixture pair for every rule |
 | `scripts/` | Citation, lockfile, self-contained, and five-language README gates |
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 The README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow for the hero, hand-written SVG for the structure diagram) and are safe to re-run; the older single-skin flow diagram, hero, and demo stay in `docs/assets/` for external deep links, while the READMEs reference only the new hero and flow-v5 light/dark pairs.
 

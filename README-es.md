@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-en-light.webp" width="100%" alt="dsh-safety-ledger-check: a la izquierda el nombre y dos frases de valor; a la derecha una fila del registro de seguridad y cualificación (Li Qiang, 16 horas frente al mínimo de 24) con la celda marcada, la tarjeta de diferencia SL-001 — fila 1, campo trainingHours, Orden n.º 3 artículo 13 — y la franja del informe: issues[] 1, skipped[] 0, el dictamen queda en manos del revisor">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-safety-ledger-check: la llamada safety_ledger_check expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de comprobación del registro de educación y cualificación en seguridad (totales: 1 error · 0 avisos · 0 referencias; SL-001: el `trainingHours` de la fila 1 es 16, por debajo del mínimo configurado de 24, citando el artículo 13 del Reglamento de formación en seguridad; todas las comprobaciones se ejecutaron)">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>safety_ledger_check</code> — la ruta absoluta del registro de educación y cualificación de muestra como entrada y el informe Markdown real de comprobación como salida (totales: 1 error · 0 avisos · 0 referencias; SL-001: el <code>trainingHours</code> de la fila 1 es 16, por debajo del mínimo configurado de 24, citando el artículo 13 del Reglamento de formación en seguridad; todas las comprobaciones declaradas se ejecutaron). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-safety-ledger-check
+
+Versión actual `0.1.11`.
 
 **Contrasta el registro de cualificación en seguridad de una obra línea por línea con las cláusulas y obtén la lista de qué fila, qué falta y qué cláusula lo exige: el dictamen queda en manos del revisor.**
 
@@ -310,6 +311,8 @@ Estructura del directorio:
 | `samples/quickstart/` | Ejemplo incluido, salida esperada y script de ejecución |
 | `tests/` | vitest: un par de fixtures conforme/infractor por regla |
 | `scripts/` | Puertas de citas, lockfile, autocontención y README en cinco idiomas |
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 Las imágenes del README se generan programáticamente con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para el hero, SVG escrito a mano para el diagrama) y se pueden reejecutar; el diagrama de flujo, el hero y la demo de una sola piel anteriores se conservan en `docs/assets/` para enlaces externos, mientras que los README solo referencian los nuevos pares claro/oscuro del hero y de flow-v5.
 

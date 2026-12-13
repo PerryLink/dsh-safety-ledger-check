@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-hero-zh-light.webp" width="100%" alt="dsh-safety-ledger-check 配图：左列是插件名与两行价值句；右侧是一份安全教育与资格台账——李强、学时 16 低于下限 24、证书有效期至 2029-01-10——下方是 SL-001 差异卡：第 1 行、字段 trainingHours、依据《生产经营单位安全培训规定》第十三条，底部 issues[] 1 条、skipped[] 0 条，结论留给审核人">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png" width="100%" alt="dsh-safety-ledger-check 真实工具结果卡片：DeepSeek Harness Web UI 中 safety_ledger_check 工具调用展开后的输入参数与工具真实返回的安全教育与资格台账核对报告（统计：错误 1 · 提示 0 · 参考 0；SL-001：第 1 行「trainingHours」为 16，小于配置下限 24，依据《生产经营单位安全培训规定》第十三条；全部检查项均已执行）">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>safety_ledger_check</code> 工具结果的真实渲染——输入是样例安全教育与资格台账的绝对路径，输出是工具真实返回的 Markdown 核对报告（统计：错误 1 · 提示 0 · 参考 0；SL-001：第 1 行「trainingHours」为 16，小于配置下限 24，依据《生产经营单位安全培训规定》第十三条；规则集声明的全部检查项均已执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-safety-ledger-check
 
-当前版本 `0.1.10`。
+当前版本 `0.1.11`。
 
 **把施工安全资格台账逐行对到条款上，拿到「哪一行、缺什么、依据哪一条」的清单——结论留给审核人。**
 
@@ -321,6 +320,8 @@ node samples/quickstart/run.mjs
 | `samples/quickstart/` | 自带样例、期望输出与试跑脚本 |
 | `tests/` | vitest：每条规则配套合规/违规夹具 |
 | `scripts/` | 引文、lockfile、自包含与五语 README 门禁 |
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-safety-ledger-check-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 出 hero，手写 SVG 出结构图），可重复执行；旧的单版流程图、hero 与演示图保留在 `docs/assets/` 供外链使用，README 引用新生成的 hero 与 flow-v5 深浅双版。
 
