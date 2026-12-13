@@ -58,9 +58,9 @@ Responde a estas preguntas:
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check, estructura: a la izquierda las columnas del registro, en el centro los criterios de SL-001..SL-011 (codificados por color según número, presencia, intervalo de fechas y marcador) y a la derecha el artículo que cada regla cita; las diez reglas se agrupan en tres bandas de evidencia con techos error, warn e info. Abajo, issues[] con regla, fila, campo y cláusula, y skipped[] con columnas ausentes, reglas desactivadas o no seleccionadas; una franja discontinua registra SL-009 sin implementar y uno de diez libros cubierto. El dictamen queda en manos del revisor">
 </picture>
 
-![dsh-safety-ledger-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check: mockup ilustrativo (salida real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 ## Instalación en tres pasos
 

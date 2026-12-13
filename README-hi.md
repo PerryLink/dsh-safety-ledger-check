@@ -58,9 +58,9 @@ dsh plugin --profile <name> add dsh-safety-ledger-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check, संरचना: बाईं ओर रजिस्टर के कॉलम, बीच में SL-001..SL-011 के मानदंड (संख्या, उपस्थिति, तिथि-अंतर और प्लेसहोल्डर के अनुसार रंग) और दाईं ओर वह धारा जिसे हर नियम उद्धृत करता है; दस नियम तीन साक्ष्य-पट्टियों में हैं जिनकी सीमाएँ error, warn और info हैं। नीचे issues[] में नियम, पंक्ति, फ़ील्ड और धारा, तथा skipped[] में अनुपस्थित कॉलम, बंद या अचयनित नियम; एक बिंदुयुक्त पट्टी SL-009 को अप्रयुक्त और दस में से एक रजिस्टर को कवर बताती है। निर्णय समीक्षक के पास रहता है">
 </picture>
 
-![dsh-safety-ledger-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 

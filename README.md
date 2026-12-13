@@ -7,7 +7,7 @@
 
 # dsh-safety-ledger-check
 
-当前版本 `0.1.9`。
+当前版本 `0.1.10`。
 
 **把施工安全资格台账逐行对到条款上，拿到「哪一行、缺什么、依据哪一条」的清单——结论留给审核人。**
 
@@ -38,9 +38,9 @@ dsh plugin --profile <name> add dsh-safety-ledger-check
 
 ## 它是什么
 
-![dsh-safety-ledger-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-safety-ledger-check` 注册 `safety_ledger_check` 工具：把台账（JSON 或 YAML）交给它，它按随包的规则库逐条核对，返回 Markdown 差异清单与结构化结果。每条发现都带规则号、行号、字段、依据条款与「建议核对」动作；没能执行的检查单列在 `skipped` 里，并写明原因。
 

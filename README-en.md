@@ -7,7 +7,7 @@
 
 # dsh-safety-ledger-check
 
-Current version `0.1.9`.
+Current version `0.1.10`.
 
 **Check a construction safety-qualification ledger line by line against the clauses and get the list of which row, what is missing, and which clause requires it — the verdict stays with the reviewer.**
 
@@ -60,9 +60,9 @@ It answers these questions:
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-flow-v5-light.svg" width="100%" alt="dsh-safety-ledger-check structure: ledger columns on the left, the criteria of SL-001..SL-011 in the middle (colour-coded by number, presence, date-gap and placeholder checks), and the article each rule cites on the right; the ten rules sit in three evidence bands whose ceilings are error, warn and info. The bottom band projects issues[] with rule, row, field and clause, and skipped[] naming missing columns, disabled or unselected rules; a dashed boundary records SL-009 as not implemented and one of ten ledgers as covered. The verdict stays with the reviewer">
 </picture>
 
-![dsh-safety-ledger-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
+![dsh-safety-ledger-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-safety-ledger-check/main/docs/assets/dsh-safety-ledger-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 ## Three-step setup
 

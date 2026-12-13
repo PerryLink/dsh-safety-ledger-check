@@ -3,12 +3,14 @@
     "path": "docs/assets/dsh-safety-ledger-check-hero.png",
     "kind": "hero",
     "alt": "dsh-safety-ledger-check terminal output",
-    "caption": "Real `pnpm test` run: 33/33 tests passed (2 test files)."
+    "caption": "Illustrative mockup: rendered from `pnpm test` run: 33/33 tests passed (2 test files).",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-safety-ledger-check-demo.gif",
     "kind": "demo",
     "alt": "Animated dsh-safety-ledger-check terminal session",
-    "caption": "The same `pnpm test` run — 33/33 tests passed — assembled line by line."
+    "caption": "Illustrative mockup: The same `pnpm test` run — 33/33 tests passed — assembled line by line.",
+    "illustrative": true
   }
 ]
