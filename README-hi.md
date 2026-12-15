@@ -17,7 +17,7 @@ DeepSeek Harness के लिए रजिस्टर-जाँच प्ल�
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.3.0-4B67B4?style=flat-square&labelColor=2B3245)](#अनुकूलता)
+[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.4.0-0-4B67B4?style=flat-square&labelColor=2B3245)](#अनुकूलता)
 [![npm](https://img.shields.io/npm/v/dsh-safety-ledger-check?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-safety-ledger-check)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-safety-ledger-check/ci.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-safety-ledger-check/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24-339933?style=flat-square&labelColor=2B3245)](#अनुकूलता)
@@ -231,7 +231,7 @@ dsh plugin --profile <name> add dsh-safety-ledger-check
 ## समस्या निवारण
 
 - **प्लगइन इंस्टॉल होता है पर टूल नहीं दिखता**: जाँचें कि `main` `lib/index.mjs` की ओर इंगित करता है और `pnpm run build` ने वह फ़ाइल बनाई है।
-- **`dsh plugin add` असंगति के कारण पैकेज अस्वीकार करता है**: पैकेज `engines.dsh` `>=0.2.1-0 <0.3.0` घोषित करता है; उस सीमा से बाहर हों तो स्पष्ट छूट दें या प्रोफ़ाइल में होस्ट संस्करण स्थिर करें।
+- **`dsh plugin add` असंगति के कारण पैकेज अस्वीकार करता है**: पैकेज `engines.dsh` `>=0.2.1-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0` घोषित करता है; उस सीमा से बाहर हों तो स्पष्ट छूट दें या प्रोफ़ाइल में होस्ट संस्करण स्थिर करें।
 - **कोई नियम नहीं चला**: टूल परिणाम का `skipped` array पढ़ें; कॉलम अनुपस्थित, नियम बंद या नियम न चुना जाना — सभी वहाँ कारण बताते हैं।
 
 ## सुरक्षा सीमाएँ और ज्ञात सीमाएँ
@@ -263,7 +263,7 @@ dsh plugin --profile <name> add dsh-safety-ledger-check
 
 | सतह | स्थिति |
 |---|---|
-| Harness | `engines.dsh`: `>=0.2.1-0 <0.3.0`; peer `@deepseek-ai/dsh-tools`: `>=0.1.4-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` |
+| Harness | `engines.dsh`: `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0`; peer `@deepseek-ai/dsh-tools`: `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | प्लेटफ़ॉर्म | सभी (शुद्ध ESM; कोई नेटिव कोड नहीं, कोई नेटवर्क नहीं, कोई मॉडल कॉल नहीं) |
 | सामग्री | JSON या YAML, UTF-8; प्रति व्यक्ति प्रति प्रशिक्षण रिकॉर्ड या प्रमाणपत्र एक पंक्ति |

@@ -157,7 +157,7 @@ rules:
         kind: dateGap
         earlierField: certIssueDate
         laterField: certExpiryDate
-        minDays: 1095
+        minYears: 3
         fix: 核对发证日期与有效期；本条规定有效期为 3 年，本条只查「不短于」，超长不报
     basis:
       document: 《建筑施工特种作业人员管理规定》
@@ -175,7 +175,7 @@ rules:
         kind: dateGap
         earlierField: workDate
         laterField: certExpiryDate
-        minDays: 1
+        minDays: 0
         fix: 核对作业日期是否落在证书有效期内；过期证书视同无证上岗
     basis:
       document: 《建筑施工特种作业人员管理规定》
@@ -193,7 +193,7 @@ rules:
         kind: dateGap
         earlierField: certIssueDate
         laterField: soloWorkDate
-        minDays: 182
+        minMonths: 6
         fix: 核对独立作业日期；首次取证人员应先经不少于 6 个月实习，实习期内不得独立作业
     basis:
       document: 《建筑施工特种作业人员管理规定》
