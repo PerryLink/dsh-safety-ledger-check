@@ -6,7 +6,7 @@
 
 # dsh-safety-ledger-check
 
-Current version `0.1.11`.
+Current version `0.1.12`.
 
 **Check a construction safety-qualification ledger line by line against the clauses and get the list of which row, what is missing, and which clause requires it — the verdict stays with the reviewer.**
 

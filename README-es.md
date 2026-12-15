@@ -6,7 +6,7 @@
 
 # dsh-safety-ledger-check
 
-Versión actual `0.1.11`.
+Versión actual `0.1.12`.
 
 **Contrasta el registro de cualificación en seguridad de una obra línea por línea con las cláusulas y obtén la lista de qué fila, qué falta y qué cláusula lo exige: el dictamen queda en manos del revisor.**
 
