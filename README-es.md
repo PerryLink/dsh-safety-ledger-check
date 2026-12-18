@@ -6,13 +6,13 @@
 
 # dsh-safety-ledger-check
 
-Versión actual `0.1.12`.
+Versión actual `0.1.13`.
 
 **Contrasta el registro de cualificación en seguridad de una obra línea por línea con las cláusulas y obtén la lista de qué fila, qué falta y qué cláusula lo exige: el dictamen queda en manos del revisor.**
 
 Un plugin de verificación de registros para DeepSeek Harness: un registro plano (una fila por persona y evento) se contrasta con un paquete de reglas versionado que revisa horas de formación previa, los cuatro elementos del registro de formación, certificados de operación especial y su vigencia, y los seis meses de prácticas; solo enumera diferencias señalables dentro del material, sin dictamen de cumplimiento ni atribución de responsabilidad.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
