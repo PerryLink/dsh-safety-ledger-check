@@ -6,7 +6,7 @@
 
 # dsh-safety-ledger-check
 
-Versão atual `0.1.14`.
+Versão atual `0.1.15`.
 
 **Confira o registro de qualificação em segurança de uma obra linha a linha contra as cláusulas e receba a lista de qual linha, o que falta e qual cláusula exige — a conclusão fica com o revisor.**
 
