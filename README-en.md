@@ -39,12 +39,17 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline re
 3. Verify installation and run the bundled sample:
 
    ```sh
+   # macOS / Linux
    dsh --profile <name> --dump-config | grep 'dsh-safety-ledger-check'
+   # Windows PowerShell
+   dsh --profile <name> --dump-config | Select-String 'dsh-safety-ledger-check'
    pnpm install && pnpm run build
    node samples/quickstart/run.mjs
    ```
 
    Running the sample (`samples/quickstart/input/SL-001-unsafe.yaml`, 16 hours vs. 24-hour minimum) outputs `safety_ledger_check: 1 issue(s) — error 1, warn 0, info 0` and `skipped: 0`.
+
+   **First-run chat prompt:** *"Run `safety_ledger_check` on `samples/quickstart/input/SL-001-unsafe.yaml` to flag insufficient training hours or missing qualification records."*
 
 ![dsh-safety-ledger-check quickstart output](docs/assets/quickstart.png)
 
@@ -131,6 +136,20 @@ pnpm install
 pnpm run check   # typecheck + test + check:citations + check:readmes + verify:self-contained + check:lockfile
 pnpm run build
 ```
+
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/SL-001-unsafe.yaml`)*
+
+
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/SL-001-unsafe.yaml`)*
+
 
 Licensed under [Apache License 2.0](LICENSE).
 

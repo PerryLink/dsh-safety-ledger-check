@@ -39,12 +39,17 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 3. 验证安装并运行自带样例：
 
    ```sh
+   # macOS / Linux
    dsh --profile <name> --dump-config | grep 'dsh-safety-ledger-check'
+   # Windows PowerShell
+   dsh --profile <name> --dump-config | Select-String 'dsh-safety-ledger-check'
    pnpm install && pnpm run build
    node samples/quickstart/run.mjs
    ```
 
    自带样例（`samples/quickstart/input/SL-001-unsafe.yaml`，岗前 16 学时低于 24 学时）会返回 `safety_ledger_check: 1 issue(s) — error 1, warn 0, info 0` 与 `skipped: 0`。
+
+   **首跑对话示例**：*「用 `safety_ledger_check` 核验 `samples/quickstart/input/SL-001-unsafe.yaml`，列出岗前培训学时或特种作业资格记录不合规的条目。」*
 
 ![dsh-safety-ledger-check 快速样例运行结果](docs/assets/quickstart.png)
 
@@ -131,6 +136,20 @@ pnpm install
 pnpm run check   # typecheck + test + check:citations + check:readmes + verify:self-contained + check:lockfile
 pnpm run build
 ```
+
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/SL-001-unsafe.yaml`，零准备直接可测)*
+
+
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/SL-001-unsafe.yaml`，零准备直接可测)*
+
 
 本项目基于 [Apache License 2.0](LICENSE) 开源。
 
