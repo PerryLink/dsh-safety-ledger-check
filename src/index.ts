@@ -1,6 +1,5 @@
 import { readFile } from 'node:fs/promises'
-import { existsSync } from 'node:fs'
-import { dirname, isAbsolute, resolve } from 'node:path'
+import { dirname, resolve } from 'node:path'
 import type { Context } from '@deepseek-ai/cordis'
 import { defineTool } from '@deepseek-ai/dsh-tools'
 import { Config } from './config.ts'
@@ -10,6 +9,8 @@ import { MaterialError } from './shared/table.ts'
 import { buildView } from './view.ts'
 import { loadRulesetFile } from './shared/memo.ts'
 import { registerPluginSkill } from './skill.ts'
+import { isFiberLive } from '@perrylink/dsh-core/runtime/lifecycle'
+import { resolvePackageFile as resolvePackageFileFrom } from '@perrylink/dsh-core/runtime/fs-compat'
 
 export const name = 'dsh-safety-ledger-check'
 export const inject = ['tools']
@@ -30,26 +31,7 @@ export const TOOL_NAME = 'safety_ledger_check'
  * @throws Error naming every location tried, when the file is absent.
  */
 export function resolvePackageFile(relative: string): string {
-  if (isAbsolute(relative)) {
-    if (existsSync(relative)) return relative
-    throw new Error(`规则库文件不存在：${relative}`)
-  }
-  const tried: string[] = []
-  let current = import.meta.dirname ?? process.cwd()
-  for (;;) {
-    const candidate = resolve(current, relative)
-    tried.push(candidate)
-    if (existsSync(candidate)) return candidate
-    const parent = dirname(current)
-    if (parent === current) break
-    current = parent
-  }
-  const fromCwd = resolve(process.cwd(), relative)
-  if (!tried.includes(fromCwd)) {
-    tried.push(fromCwd)
-    if (existsSync(fromCwd)) return fromCwd
-  }
-  throw new Error(`规则库文件未找到：${relative}；已尝试 ${tried.length} 个位置，最近一处为 ${tried[0] ?? ''}`)
+  return resolvePackageFileFrom(import.meta.dirname, relative)
 }
 
 /** Read material from a file path or use the inline text as-is. */
@@ -75,11 +57,10 @@ async function readMaterial(file: string | undefined, material: string | undefin
  * @param config - validated configuration.
  */
 export function apply(ctx: Context, config: ConfigShape): () => void {
-  const fiber = (ctx as { fiber?: { isDisposed?: boolean; signal?: AbortSignal } }).fiber
-  const fiberSignal = fiber?.signal
-  if (fiber?.isDisposed || fiberSignal?.aborted) return () => {}
+  if (!isFiberLive(ctx)) return () => {}
+  const fiberSignal = (ctx as { fiber?: { signal?: AbortSignal } }).fiber?.signal
   ;(ctx as { inject?: (deps: string[], cb: (skillCtx: { fiber?: { isDisposed?: boolean; signal?: AbortSignal }; effect?: (fn: () => () => void, label?: string) => void }) => void) => void }).inject?.(['skills'], (skillCtx) => {
-    if (skillCtx.fiber?.isDisposed || skillCtx.fiber?.signal?.aborted) return
+    if (!isFiberLive(skillCtx)) return
     if (typeof skillCtx.effect === 'function') {
       skillCtx.effect(() => {
         const dispose = registerPluginSkill(skillCtx)
